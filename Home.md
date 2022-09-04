@@ -14,7 +14,7 @@ A testbench ROS2 plugin which allows for testing of neural A* in commonly simula
 
 ### Roadmap:
 
-- [ ] Setting up a simulation environment - Turtlebot3 with Nav2 on Ubuntu 18.04, ROS2 Humble, SLAM Toolbox
+- [ ] Setting up a simulation environment - Turtlebot3 with Nav2 on Ubuntu 20.04, ROS2 Foxy, SLAM Toolbox
 - [ ] Dataset collection with TB3
 - [ ] Evaluation on Vanilla Neural A*
 - [ ] Model retraining and Encoder-Decoder network optimisation for CostMaps
@@ -23,7 +23,7 @@ A testbench ROS2 plugin which allows for testing of neural A* in commonly simula
 
 Future considerations:
 
-* Improvements along the lines of adding a parameter interface between the planner plugin and the Neural A* node that allows for tuning and configuring the planner.
+* Improvements include adding a parameter interface between the planner plugin and the Neural A* node that allows for tuning and configuring the planner.
 * Adding new heuristics and inclusion of Ackermann and Omnidirectional dynamics.
 
 
